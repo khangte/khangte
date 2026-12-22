@@ -25,15 +25,13 @@
 
 ### 💻 Projects
 
-#### [멀티에이전트 오케스트레이션 환경](https://github.com/khangte/my-ai-team) (지속 개선)
+#### [멀티에이전트 오케스트레이션](https://github.com/khangte/my-ai-team) (지속 개선)
 
 개인 프로젝트
 
-- Claude Code & Codex 기반 멀티에이전트 오케스트레이션 환경 구축
+- 구현(Claude Code)과 검증(Codex)을 분리한 멀티에이전트 개발 워크플로우 설계
 
-- 역할별 에이전트 관리 및 메시지 전달 자동화
-
-- 다중 운영체제 및 컨테이너 환경 설치 자동화
+- tmux 기반 에이전트 간 메시지 전달 구현
 
 #### [이벤트 로그 스트리밍 ETL 파이프라인](https://github.com/khangte/streaming-data-pipeline) (2026.11)
 
